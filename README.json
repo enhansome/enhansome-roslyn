@@ -15,11 +15,11 @@
             "id": 29078997,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-27T12:51:19Z",
+            "last_commit": "2026-11-28T03:32:38Z",
             "open_issues": 6829,
             "owner": "dotnet",
             "repo": "roslyn",
-            "stars": 20795,
+            "stars": 20800,
             "topics": [
               "csharp",
               "hacktoberfest",
@@ -80,7 +80,7 @@
             "open_issues": 128,
             "owner": "dotnet-script",
             "repo": "dotnet-script",
-            "stars": 3010,
+            "stars": 3009,
             "topics": [
               "csharp-script",
               "csi",
@@ -166,8 +166,8 @@
             "id": 114865076,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-26T19:57:58Z",
-            "open_issues": 66,
+            "last_commit": "2026-11-28T19:22:03Z",
+            "open_issues": 63,
             "owner": "icsharpcode",
             "repo": "CodeConverter",
             "stars": 916,
@@ -362,7 +362,7 @@
             "open_issues": 222,
             "owner": "dotnet",
             "repo": "roslynator",
-            "stars": 3504,
+            "stars": 3506,
             "topics": [
               "csharp",
               "dotnet",
@@ -388,7 +388,7 @@
             "open_issues": 27,
             "owner": "DotNetAnalyzers",
             "repo": "StyleCopAnalyzers",
-            "stars": 2875,
+            "stars": 2876,
             "topics": [
               "csharp",
               "linting"
@@ -435,7 +435,7 @@
             "open_issues": 145,
             "owner": "code-cracker",
             "repo": "code-cracker",
-            "stars": 1144,
+            "stars": 1143,
             "topics": [
               "hacktoberfest"
             ]
@@ -507,7 +507,7 @@
             "id": 5582516,
             "language": "C#",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T00:34:42Z",
+            "last_commit": "2026-11-28T00:32:12Z",
             "open_issues": 258,
             "owner": "SonarSource",
             "repo": "sonar-dotnet",
@@ -684,8 +684,8 @@
             "id": 156765478,
             "language": "C#",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-24T18:29:56Z",
-            "open_issues": 4,
+            "last_commit": "2026-11-28T07:06:24Z",
+            "open_issues": 3,
             "owner": "cezarypiatek",
             "repo": "RoslynTestKit",
             "stars": 27,
@@ -910,7 +910,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:22:02.682Z",
+    "last_updated": "2026-11-28T21:24:58.292Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of awesome Roslyn books, tutorials, open-source projects, analyzers, code fixes, refactorings, and source generators",
