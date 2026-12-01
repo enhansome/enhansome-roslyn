@@ -15,11 +15,11 @@
             "id": 29078997,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-29T08:55:04Z",
-            "open_issues": 6836,
+            "last_commit": "2026-12-01T02:32:52Z",
+            "open_issues": 6845,
             "owner": "dotnet",
             "repo": "roslyn",
-            "stars": 20802,
+            "stars": 20805,
             "topics": [
               "csharp",
               "hacktoberfest",
@@ -507,8 +507,8 @@
             "id": 5582516,
             "language": "C#",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T00:32:12Z",
-            "open_issues": 258,
+            "last_commit": "2026-12-01T01:14:37Z",
+            "open_issues": 260,
             "owner": "SonarSource",
             "repo": "sonar-dotnet",
             "stars": 925,
@@ -773,7 +773,7 @@
             "language": "C#",
             "license": "MIT",
             "last_commit": "2026-08-25T11:57:47Z",
-            "open_issues": 2,
+            "open_issues": 3,
             "owner": "trampster",
             "repo": "JsonSrcGen",
             "stars": 151,
@@ -910,7 +910,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:28:28.310Z",
+    "last_updated": "2026-12-01T04:15:35.421Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of awesome Roslyn books, tutorials, open-source projects, analyzers, code fixes, refactorings, and source generators",
