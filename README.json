@@ -15,11 +15,11 @@
             "id": 29078997,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-12-01T02:32:52Z",
+            "last_commit": "2026-12-01T23:46:16Z",
             "open_issues": 6845,
             "owner": "dotnet",
             "repo": "roslyn",
-            "stars": 20805,
+            "stars": 20807,
             "topics": [
               "csharp",
               "hacktoberfest",
@@ -46,7 +46,7 @@
             "open_issues": 8,
             "owner": "amis92",
             "repo": "csharp-source-generators",
-            "stars": 2419,
+            "stars": 2418,
             "topics": [
               "awesome-list",
               "csharp",
@@ -170,7 +170,7 @@
             "open_issues": 63,
             "owner": "icsharpcode",
             "repo": "CodeConverter",
-            "stars": 916,
+            "stars": 915,
             "topics": [
               "c-sharp",
               "code-converter",
@@ -362,7 +362,7 @@
             "open_issues": 222,
             "owner": "dotnet",
             "repo": "roslynator",
-            "stars": 3506,
+            "stars": 3505,
             "topics": [
               "csharp",
               "dotnet",
@@ -388,7 +388,7 @@
             "open_issues": 27,
             "owner": "DotNetAnalyzers",
             "repo": "StyleCopAnalyzers",
-            "stars": 2876,
+            "stars": 2877,
             "topics": [
               "csharp",
               "linting"
@@ -507,7 +507,7 @@
             "id": 5582516,
             "language": "C#",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T01:14:37Z",
+            "last_commit": "2026-12-02T00:41:31Z",
             "open_issues": 260,
             "owner": "SonarSource",
             "repo": "sonar-dotnet",
@@ -910,7 +910,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T04:15:35.421Z",
+    "last_updated": "2026-12-02T11:59:48.141Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of awesome Roslyn books, tutorials, open-source projects, analyzers, code fixes, refactorings, and source generators",
@@ -922,7 +922,7 @@
       "open_issues": 14,
       "owner": "ironcev",
       "repo": "awesome-roslyn",
-      "stars": 734,
+      "stars": 733,
       "topics": [
         "awesome",
         "awesome-list",
