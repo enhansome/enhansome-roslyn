@@ -15,11 +15,11 @@
             "id": 29078997,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-12-01T23:46:16Z",
-            "open_issues": 6845,
+            "last_commit": "2026-12-31T02:07:58Z",
+            "open_issues": 6894,
             "owner": "dotnet",
             "repo": "roslyn",
-            "stars": 20807,
+            "stars": 20827,
             "topics": [
               "csharp",
               "hacktoberfest",
@@ -42,11 +42,11 @@
             "id": 302673564,
             "language": null,
             "license": "CC0-1.0",
-            "last_commit": "2026-09-02T22:01:01Z",
-            "open_issues": 8,
+            "last_commit": "2026-12-31T09:38:17Z",
+            "open_issues": 3,
             "owner": "amis92",
             "repo": "csharp-source-generators",
-            "stars": 2418,
+            "stars": 2415,
             "topics": [
               "awesome-list",
               "csharp",
@@ -77,10 +77,10 @@
             "language": "C#",
             "license": "MIT",
             "last_commit": "2026-11-16T16:39:25Z",
-            "open_issues": 128,
+            "open_issues": 127,
             "owner": "dotnet-script",
             "repo": "dotnet-script",
-            "stars": 3009,
+            "stars": 3010,
             "topics": [
               "csharp-script",
               "csi",
@@ -103,11 +103,11 @@
             "id": 28289776,
             "language": "C#",
             "license": "Apache-2.0",
-            "last_commit": "2025-05-31T00:25:36Z",
+            "last_commit": "2026-12-14T23:15:36Z",
             "open_issues": 13,
             "owner": "KirillOsenkov",
             "repo": "RoslynQuoter",
-            "stars": 1105,
+            "stars": 1103,
             "topics": []
           },
           "first_seen": "2026-08-28T23:13:26.351Z"
@@ -128,7 +128,7 @@
             "open_issues": 32,
             "owner": "dotnetcore",
             "repo": "FlubuCore",
-            "stars": 936,
+            "stars": 937,
             "topics": [
               "build",
               "build-automation",
@@ -166,11 +166,11 @@
             "id": 114865076,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-28T19:22:03Z",
-            "open_issues": 63,
+            "last_commit": "2027-01-01T19:28:44Z",
+            "open_issues": 31,
             "owner": "icsharpcode",
             "repo": "CodeConverter",
-            "stars": 915,
+            "stars": 916,
             "topics": [
               "c-sharp",
               "code-converter",
@@ -199,7 +199,7 @@
             "open_issues": 18,
             "owner": "antiufo",
             "repo": "roslyn-linq-rewrite",
-            "stars": 713,
+            "stars": 712,
             "topics": []
           },
           "first_seen": "2026-08-28T23:13:26.351Z"
@@ -220,7 +220,7 @@
             "open_issues": 53,
             "owner": "daveaglick",
             "repo": "Scripty",
-            "stars": 617,
+            "stars": 614,
             "topics": []
           },
           "first_seen": "2026-08-28T23:13:26.351Z"
@@ -262,7 +262,7 @@
             "open_issues": 19,
             "owner": "Testura",
             "repo": "Testura.Code",
-            "stars": 298,
+            "stars": 296,
             "topics": [
               "code-generation",
               "roslyn-api",
@@ -308,7 +308,7 @@
             "open_issues": 2,
             "owner": "unoplatform",
             "repo": "Uno.SourceGeneration",
-            "stars": 133,
+            "stars": 132,
             "topics": [
               "csharp",
               "generator",
@@ -358,11 +358,11 @@
             "id": 57153744,
             "language": "C#",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-01T09:50:14Z",
-            "open_issues": 222,
+            "last_commit": "2027-01-01T20:42:19Z",
+            "open_issues": 29,
             "owner": "dotnet",
             "repo": "roslynator",
-            "stars": 3505,
+            "stars": 3504,
             "topics": [
               "csharp",
               "dotnet",
@@ -384,11 +384,11 @@
             "id": 26768275,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-25T21:44:40Z",
-            "open_issues": 27,
+            "last_commit": "2026-12-29T14:51:37Z",
+            "open_issues": 22,
             "owner": "DotNetAnalyzers",
             "repo": "StyleCopAnalyzers",
-            "stars": 2877,
+            "stars": 2878,
             "topics": [
               "csharp",
               "linting"
@@ -412,7 +412,7 @@
             "open_issues": 1060,
             "owner": "dotnet",
             "repo": "roslyn-analyzers",
-            "stars": 1670,
+            "stars": 1668,
             "topics": [
               "hacktoberfest"
             ]
@@ -435,7 +435,7 @@
             "open_issues": 145,
             "owner": "code-cracker",
             "repo": "code-cracker",
-            "stars": 1143,
+            "stars": 1141,
             "topics": [
               "hacktoberfest"
             ]
@@ -458,7 +458,7 @@
             "open_issues": 98,
             "owner": "SergeyTeplyakov",
             "repo": "ErrorProne.NET",
-            "stars": 1135,
+            "stars": 1136,
             "topics": []
           },
           "first_seen": "2026-08-28T23:13:26.351Z"
@@ -479,7 +479,7 @@
             "open_issues": 10,
             "owner": "cezarypiatek",
             "repo": "MappingGenerator",
-            "stars": 1019,
+            "stars": 1018,
             "topics": [
               "automapper",
               "c-sharp",
@@ -507,11 +507,11 @@
             "id": 5582516,
             "language": "C#",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T00:41:31Z",
-            "open_issues": 260,
+            "last_commit": "2026-12-31T00:28:13Z",
+            "open_issues": 258,
             "owner": "SonarSource",
             "repo": "sonar-dotnet",
-            "stars": 925,
+            "stars": 924,
             "topics": [
               "c-sharp",
               "code-quality",
@@ -541,7 +541,7 @@
             "open_issues": 32,
             "owner": "microsoft",
             "repo": "RoslynClrHeapAllocationAnalyzer",
-            "stars": 655,
+            "stars": 654,
             "topics": [
               "allocations",
               "compiler",
@@ -566,7 +566,7 @@
             "open_issues": 132,
             "owner": "icsharpcode",
             "repo": "RefactoringEssentials",
-            "stars": 632,
+            "stars": 631,
             "topics": []
           },
           "first_seen": "2026-08-28T23:13:26.351Z"
@@ -587,7 +587,7 @@
             "open_issues": 4,
             "owner": "bkoelman",
             "repo": "CSharpGuidelinesAnalyzer",
-            "stars": 148,
+            "stars": 147,
             "topics": [
               "analyzer",
               "c-sharp",
@@ -633,7 +633,7 @@
             "open_issues": 0,
             "owner": "tom-englert",
             "repo": "Nullable.Extended",
-            "stars": 62,
+            "stars": 63,
             "topics": [
               "agent-skills",
               "mcp-server",
@@ -745,11 +745,11 @@
             "id": 311397865,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-10-19T09:51:34Z",
+            "last_commit": "2026-12-31T09:57:02Z",
             "open_issues": 2,
             "owner": "diegofrata",
             "repo": "Generator.Equals",
-            "stars": 194,
+            "stars": 193,
             "topics": [
               "csharp",
               "csharp-sourcegenerator",
@@ -910,7 +910,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T11:59:48.141Z",
+    "last_updated": "2027-01-01T21:02:34.196Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of awesome Roslyn books, tutorials, open-source projects, analyzers, code fixes, refactorings, and source generators",
@@ -922,7 +922,7 @@
       "open_issues": 14,
       "owner": "ironcev",
       "repo": "awesome-roslyn",
-      "stars": 733,
+      "stars": 731,
       "topics": [
         "awesome",
         "awesome-list",
