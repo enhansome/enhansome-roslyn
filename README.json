@@ -16,7 +16,7 @@
             "language": "C#",
             "license": "MIT",
             "last_commit": "2026-12-31T02:07:58Z",
-            "open_issues": 6894,
+            "open_issues": 6896,
             "owner": "dotnet",
             "repo": "roslyn",
             "stars": 20827,
@@ -284,7 +284,7 @@
             "language": "C#",
             "license": "BSD-2-Clause",
             "last_commit": "2024-11-18T23:48:33Z",
-            "open_issues": 40,
+            "open_issues": 42,
             "owner": "ashmind",
             "repo": "mirrorsharp",
             "stars": 233,
@@ -358,8 +358,8 @@
             "id": 57153744,
             "language": "C#",
             "license": "NOASSERTION",
-            "last_commit": "2027-01-01T20:42:19Z",
-            "open_issues": 29,
+            "last_commit": "2027-01-02T17:56:33Z",
+            "open_issues": 30,
             "owner": "dotnet",
             "repo": "roslynator",
             "stars": 3504,
@@ -910,7 +910,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2027-01-01T21:02:34.196Z",
+    "last_updated": "2027-01-02T19:09:50.098Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of awesome Roslyn books, tutorials, open-source projects, analyzers, code fixes, refactorings, and source generators",
